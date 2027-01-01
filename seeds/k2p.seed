@@ -126,3 +126,7 @@ CONFIG_ZRAM_DEF_COMP_ZSTD=y
 # CONFIG_PACKAGE_luci-i18n-autoreboot-zh-cn is not set
 CONFIG_PACKAGE_lldpd=y
 CONFIG_PACKAGE_luci-app-lldpd=y
+# CONFIG_PACKAGE_kmod-mt7615e is not set
+# CONFIG_PACKAGE_kmod-mt7615-firmware is not set
+CONFIG_PACKAGE_kmod-mt7615d=y
+CONFIG_PACKAGE_kmod-mt7615d_dbdc=y
